@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SECURE UI - Export Screenshot</title>
+    <style>
+        body { margin: 0; padding: 20px; font-family: Arial; background: #f0f0f0; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { color: #333; }
+        .instructions { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        button { 
+            background: #10b981; color: white; border: none; 
+            padding: 12px 24px; border-radius: 6px; cursor: pointer; 
+            font-size: 16px; margin: 10px 0;
+        }
+        button:hover { background: #059669; }
+        .iframe-container { 
+            background: white; border-radius: 8px; overflow: hidden; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        iframe { 
+            width: 100%; height: 650px; border: none; display: block; 
+        }
+        .info { background: #e8f5e9; padding: 15px; border-radius: 6px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔒 SECURE Home Security UI - Screenshot Export</h1>
+        
+        <div class="instructions">
+            <h2>Quick Start: Export as PNG</h2>
+            
+            <div class="info">
+                <strong>✅ Easiest Method (30 seconds):</strong><br>
+                1. Press <code>Ctrl + Shift + S</code> on Windows<br>
+                2. Or <code>Cmd + Shift + 4</code> on Mac<br>
+                3. Drag to select the UI preview below<br>
+                4. File will be saved as PNG automatically
+            </div>
+
+            <div class="info">
+                <strong>✅ Browser DevTools Method:</strong><br>
+                1. Right-click on the preview → "Inspect" (or press F12)<br>
+                2. Press <code>Ctrl + Shift + P</code><br>
+                3. Type "screenshot" and select "Capture full page screenshot"<br>
+                4. PNG will download automatically (1024×600)
+            </div>
+
+            <div class="info">
+                <strong>✅ One-Click Export:</strong><br>
+                <button onclick="downloadScreenshot()">📥 Download as PNG (1024×600)</button>
+                <p><em>Uses html2canvas library - captures preview as PNG</em></p>
+            </div>
+        </div>
+
+        <h2>UI Preview</h2>
+        <div class="iframe-container">
+            <iframe src="./index.html" allow="autoplay"></iframe>
+        </div>
+
+        <div class="instructions" style="margin-top: 30px;">
+            <h3>Manual Screenshot Guide</h3>
+            <ol>
+                <li><strong>On Windows:</strong> Use Snipping Tool (Win + Shift + S) and drag over the preview</li>
+                <li><strong>On Mac:</strong> Use Screenshot (Cmd + Shift + 4) and drag to select area</li>
+                <li><strong>Save as:</strong> <code>SECURE_Home_Security_UI.png</code></li>
+                <li><strong>Verify:</strong> 1024×600 px resolution, sharp quality</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script>
+        async function downloadScreenshot() {
+            try {
+                // Get the iframe content
+                const iframe = document.querySelector('iframe');
+                const iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
+                
+                if (!iframeDoc) {
+                    alert('Could not access iframe. Please use browser screenshot tools instead.');
+                    return;
+                }
+
+                // Create canvas from iframe content
+                const canvas = await html2canvas(iframeDoc.documentElement, {
+                    width: 1024,
+                    height: 600,
+                    scale: 2,
+                    useCORS: true,
+                    logging: false
+                });
+
+                // Download as PNG
+                const link = document.createElement('a');
+                link.href = canvas.toDataURL('image/png');
+                link.download = 'SECURE_Home_Security_UI.png';
+                link.click();
+
+                alert('✅ Screenshot saved as SECURE_Home_Security_UI.png (1024×600)');
+            } catch (error) {
+                console.error('Error:', error);
+                alert('⚠️ Could not capture screenshot. Please use the browser screenshot tools above instead.');
+            }
+        }
+    </script>
+</body>
+</html>

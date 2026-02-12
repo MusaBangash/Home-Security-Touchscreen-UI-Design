@@ -1,0 +1,450 @@
+{
+  "version": "1.0",
+  "name": "SECURE Home Security UI - Design System",
+  "description": "Premium 7-inch Touch Alarm Panel UI Design System for Figma/Illustrator",
+  "design_specifications": {
+    "project": {
+      "name": "SECURE Home Security",
+      "canvas_size": {
+        "width": 1024,
+        "height": 600
+      },
+      "unit": "pixels",
+      "dpi": 72,
+      "device": "7 inch Touch Panel"
+    },
+    "colors": {
+      "primary": {
+        "name": "Primary White",
+        "value": "#FFFFFF",
+        "rgb": "rgb(255, 255, 255)",
+        "description": "Main text, primary UI elements"
+      },
+      "secondary": {
+        "name": "Secondary Gray",
+        "value": "#A0A6B1",
+        "rgb": "rgb(160, 166, 177)",
+        "description": "Secondary text, status indicators"
+      },
+      "tertiary": {
+        "name": "Tertiary Gray",
+        "value": "#6B7280",
+        "rgb": "rgb(107, 114, 128)",
+        "description": "Tertiary text, captions, descriptions"
+      },
+      "accent_active": {
+        "name": "Accent - Active/Success",
+        "value": "#10B981",
+        "rgb": "rgb(16, 185, 129)",
+        "description": "Active states, success indicators, system ready"
+      },
+      "alert_sos": {
+        "name": "Alert - SOS",
+        "value": "#EF4444",
+        "rgb": "rgb(239, 68, 68)",
+        "description": "Emergency SOS button and alerts"
+      },
+      "background_main": {
+        "name": "Background Main",
+        "value": "#0A0E12",
+        "rgb": "rgb(10, 14, 18)",
+        "description": "Main background color"
+      },
+      "surface_light": {
+        "name": "Surface Light",
+        "value": "rgba(255, 255, 255, 0.03)",
+        "rgba": "rgba(255, 255, 255, 0.03)",
+        "description": "Light surface backgrounds (cards, panels)"
+      },
+      "surface_border": {
+        "name": "Surface Border",
+        "value": "rgba(255, 255, 255, 0.08)",
+        "rgba": "rgba(255, 255, 255, 0.08)",
+        "description": "Subtle borders and dividers"
+      },
+      "accent_dark": {
+        "name": "Accent Dark",
+        "value": "rgba(16, 185, 129, 0.15)",
+        "rgba": "rgba(16, 185, 129, 0.15)",
+        "description": "Dark accent for badge backgrounds"
+      },
+      "accent_dark_border": {
+        "name": "Accent Dark Border",
+        "value": "rgba(16, 185, 129, 0.3)",
+        "rgba": "rgba(16, 185, 129, 0.3)",
+        "description": "Dark accent for borders"
+      }
+    },
+    "typography": {
+      "font_family": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+      "scales": [
+        {
+          "name": "H1 - Main Time",
+          "size": 96,
+          "weight": 300,
+          "line_height": 1,
+          "letter_spacing": -2,
+          "usage": "Large clock display"
+        },
+        {
+          "name": "H2 - Temperature",
+          "size": 40,
+          "weight": 300,
+          "line_height": 1,
+          "letter_spacing": -1,
+          "usage": "Weather main temperature"
+        },
+        {
+          "name": "H3 - Date Display",
+          "size": 20,
+          "weight": 400,
+          "line_height": 1.2,
+          "letter_spacing": 0.5,
+          "usage": "Date, day, month, year"
+        },
+        {
+          "name": "Body - Button Labels",
+          "size": 13,
+          "weight": 600,
+          "line_height": 1.2,
+          "letter_spacing": 0.8,
+          "usage": "Control button text, main labels"
+        },
+        {
+          "name": "Small - UI Labels",
+          "size": 12,
+          "weight": 500,
+          "line_height": 1.4,
+          "letter_spacing": 0.5,
+          "usage": "Temperature ranges, descriptions"
+        },
+        {
+          "name": "Caption - Mini Text",
+          "size": 11,
+          "weight": 600,
+          "line_height": 1,
+          "letter_spacing": 0.5,
+          "usage": "Status badges, small labels"
+        },
+        {
+          "name": "Mini - Status Bar",
+          "size": 14,
+          "weight": 500,
+          "line_height": 1,
+          "letter_spacing": 0.5,
+          "usage": "Status bar text, mini clock"
+        }
+      ]
+    },
+    "spacing": {
+      "base": 4,
+      "values": {
+        "xs": 4,
+        "sm": 8,
+        "md": 12,
+        "lg": 16,
+        "xl": 20,
+        "2xl": 30
+      },
+      "padding": {
+        "container": 20,
+        "card": 16,
+        "button": 16,
+        "status_bar": 16
+      },
+      "gaps": {
+        "grid": 12,
+        "horizontal": 20,
+        "vertical": 20
+      }
+    },
+    "border_radius": {
+      "sm": 12,
+      "md": 16,
+      "lg": 20,
+      "full": 24
+    },
+    "interactions": {
+      "button": {
+        "default": {
+          "background": "rgba(255, 255, 255, 0.03)",
+          "border": "rgba(255, 255, 255, 0.08)",
+          "color": "#A0A6B1"
+        },
+        "hover": {
+          "background": "rgba(255, 255, 255, 0.06)",
+          "border": "rgba(255, 255, 255, 0.12)",
+          "transform": "translateY(-2px)"
+        },
+        "active": {
+          "background": "rgba(16, 185, 129, 0.2)",
+          "border": "rgba(16, 185, 129, 0.4)",
+          "color": "#10B981"
+        },
+        "pressed": {
+          "background": "rgba(16, 185, 129, 0.3)",
+          "transform": "translateY(0)"
+        }
+      },
+      "sos_button": {
+        "default": {
+          "background": "rgba(239, 68, 68, 0.1)",
+          "border": "rgba(239, 68, 68, 0.2)",
+          "color": "#EF4444"
+        },
+        "hover": {
+          "background": "rgba(239, 68, 68, 0.2)",
+          "border": "rgba(239, 68, 68, 0.4)"
+        },
+        "pressed": {
+          "background": "rgba(239, 68, 68, 0.3)"
+        }
+      }
+    },
+    "components": [
+      {
+        "name": "Button - Control",
+        "description": "Standard control button for system commands",
+        "size": {
+          "width": "100%",
+          "height": "100%",
+          "min_height": 60
+        },
+        "states": ["default", "hover", "active", "pressed"],
+        "properties": {
+          "border_radius": 16,
+          "backdrop_filter": "blur(10px)",
+          "transition": "all 0.3s ease"
+        },
+        "variants": [
+          "Log",
+          "Settings",
+          "Arm",
+          "Disarm",
+          "Home Arm"
+        ]
+      },
+      {
+        "name": "Button - SOS",
+        "description": "Emergency SOS button with red alert styling",
+        "size": {
+          "width": "100%",
+          "height": "100%",
+          "min_height": 60
+        },
+        "states": ["default", "hover", "pressed"],
+        "properties": {
+          "border_radius": 16,
+          "backdrop_filter": "blur(10px)",
+          "color": "#EF4444"
+        }
+      },
+      {
+        "name": "Status Bar",
+        "description": "Top system status bar with time and icons",
+        "size": {
+          "width": 1024,
+          "height": 48
+        },
+        "layout": "flex",
+        "properties": {
+          "background": "rgba(255, 255, 255, 0.03)",
+          "border_bottom": "1px solid rgba(255, 255, 255, 0.08)",
+          "border_radius": 12,
+          "padding": 16,
+          "backdrop_filter": "blur(10px)"
+        }
+      },
+      {
+        "name": "Weather Card",
+        "description": "Weather information with icon, temperature, and details",
+        "size": {
+          "min_width": 280,
+          "height": 64
+        },
+        "layout": "flex",
+        "properties": {
+          "background": "rgba(255, 255, 255, 0.02)",
+          "border": "1px solid rgba(255, 255, 255, 0.08)",
+          "border_radius": 20,
+          "padding": 16,
+          "backdrop_filter": "blur(10px)"
+        }
+      },
+      {
+        "name": "System Badge",
+        "description": "System status badge (Ready, Armed, etc.)",
+        "size": {
+          "height": 24
+        },
+        "layout": "flex",
+        "properties": {
+          "background": "rgba(16, 185, 129, 0.1)",
+          "border": "1px solid rgba(16, 185, 129, 0.2)",
+          "border_radius": 24,
+          "padding": "10px 16px",
+          "font_size": 13,
+          "font_weight": 600
+        }
+      }
+    ],
+    "layout": {
+      "main_sections": [
+        {
+          "name": "Status Bar",
+          "position": "top",
+          "height": 48,
+          "width": 1024,
+          "padding": "0 16px"
+        },
+        {
+          "name": "Left Section",
+          "position": "left",
+          "width": "60%",
+          "flex": 1.2,
+          "content": [
+            "Main Time (96px)",
+            "Date Display (20px)",
+            "System Status Badge",
+            "Weather Card"
+          ]
+        },
+        {
+          "name": "Right Section",
+          "position": "right",
+          "width": "40%",
+          "flex": 1,
+          "layout": "grid",
+          "grid": "3 columns × 2 rows",
+          "gap": 12,
+          "content": [
+            "Log Button",
+            "Settings Button",
+            "SOS Button",
+            "Arm Button",
+            "Disarm Button",
+            "Home Arm Button"
+          ]
+        }
+      ]
+    },
+    "icons": [
+      {
+        "name": "Log",
+        "description": "Document/list icon for activity log",
+        "size": 36,
+        "style": "outline",
+        "stroke_width": 1.5
+      },
+      {
+        "name": "Settings",
+        "description": "Gear icon for settings access",
+        "size": 36,
+        "style": "outline",
+        "stroke_width": 1.5
+      },
+      {
+        "name": "SOS",
+        "description": "Custom SOS alert badge",
+        "size": 36,
+        "style": "badge",
+        "background": "rgba(239, 68, 68, 0.15)",
+        "text": "SOS"
+      },
+      {
+        "name": "Arm",
+        "description": "Shield with checkmark for arm mode",
+        "size": 36,
+        "style": "outline",
+        "stroke_width": 1.5
+      },
+      {
+        "name": "Disarm",
+        "description": "Shield with minus for disarm mode",
+        "size": 36,
+        "style": "outline",
+        "stroke_width": 1.5
+      },
+      {
+        "name": "Home Arm",
+        "description": "House icon for home/stay arm mode",
+        "size": 36,
+        "style": "outline",
+        "stroke_width": 1.5
+      },
+      {
+        "name": "Weather - Sun Cloud",
+        "description": "Partly cloudy weather icon",
+        "size": 64,
+        "style": "outline",
+        "stroke_width": 1.5
+      },
+      {
+        "name": "Signal Bars",
+        "description": "LTE signal strength indicator (4 bars)",
+        "size": 24,
+        "style": "outline"
+      },
+      {
+        "name": "WiFi",
+        "description": "WiFi connectivity indicator",
+        "size": 24,
+        "style": "outline"
+      },
+      {
+        "name": "Battery",
+        "description": "Battery level indicator with percentage",
+        "size": 24,
+        "style": "outline"
+      }
+    ],
+    "accessibility": {
+      "contrast_ratios": {
+        "primary_text": "white_on_dark: 21:1 (WCAG AAA)",
+        "secondary_text": "gray_on_dark: 7.5:1 (WCAG AA)",
+        "button_text": "green_on_light: 10:1 (WCAG AAA)"
+      },
+      "touch_targets": {
+        "minimum_size": "60×60 px",
+        "recommended_spacing": "12 px minimum between targets",
+        "button_size": "Full grid item ~170×90 px"
+      },
+      "readability": {
+        "minimum_font_size": "11px",
+        "line_height_ratio": 1.2,
+        "letter_spacing": "varies by scale"
+      }
+    }
+  },
+  "export_instructions": {
+    "figma": {
+      "steps": [
+        "1. Create new Figma file",
+        "2. Create frame 1024×600 px",
+        "3. Apply background: #0a0e12",
+        "4. Add components following design specifications",
+        "5. Create component sets for buttons",
+        "6. Export as .fig file"
+      ]
+    },
+    "illustrator": {
+      "steps": [
+        "1. Create new document 1024×600 px",
+        "2. Set up layers per section",
+        "3. Import or recreate SVG icons",
+        "4. Add typographic elements",
+        "5. Create symbols for reusable components",
+        "6. Save as .ai file (2024+ format)"
+      ]
+    },
+    "png": {
+      "steps": [
+        "1. Open index.html in browser",
+        "2. Press F12 for DevTools",
+        "3. Press Ctrl+Shift+P and select 'screenshot'",
+        "4. Or use Ctrl+Shift+S on Windows",
+        "5. Save as SECURE_Home_Security_UI.png"
+      ]
+    }
+  }
+}
